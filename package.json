@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "proxy-chain": "^2.5.9",
+    "puppeteer": "^23.0.2"
+  }
+}
